@@ -1,0 +1,14 @@
+    # Data files
+    *.csv
+    *.xlsx
+    *.npy
+    *.pkl
+
+    # Python environment
+    __pycache__/
+    venv/
+    .env
+
+    # OS files
+    .DS_Store
+    Thumbs.db
